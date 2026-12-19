@@ -181,9 +181,14 @@ java -cp "bin:lib/*" ui.BukuFrame
 ---
 ## Hasil Output
 
-Proses Menambahkan Buku Baru.png
+## Proses Penambahan Buku 
+<img width="978" height="633" alt="Proses Menambahkan Buku Baru" src="https://github.com/user-attachments/assets/ffee16b6-80ad-4ec5-95cd-d81a11ab8170" />
 
-Proses Penambahan Berhasil.png
+
+
+## Penambahan Buku Berhasil di Tambahkan
+<img width="982" height="640" alt="Proses Penambahan Berhasil" src="https://github.com/user-attachments/assets/0aab8ac2-8762-4798-9f3a-44e2466fd8f7" />
+
 
 ## Teknologi
 
