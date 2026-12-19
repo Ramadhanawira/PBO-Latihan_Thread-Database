@@ -181,8 +181,7 @@ java -cp "bin:lib/*" ui.BukuFrame
 ---
 ## Hasil Output
 
-Proses Menambahkan Buku Baru.pn
-
+Proses Menambahkan Buku Baru.png
 
 Proses Penambahan Berhasil.png
 
