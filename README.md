@@ -179,6 +179,12 @@ java -cp "bin:lib/*" ui.BukuFrame
 | Validasi input | `BukuFrame.bacaForm` |
 
 ---
+## Hasil Output
+
+Proses Menambahkan Buku Baru.png
+
+
+Proses Penambahan Berhasil.png
 
 ## Teknologi
 
