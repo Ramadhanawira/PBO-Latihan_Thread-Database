@@ -194,7 +194,20 @@ java -cp "bin:lib/*" ui.IkanFrame
 ## Setelah di Tambah Ikan
 <img width="1130" height="712" alt="Proses Menambah Ikan Berhasil" src="https://github.com/user-attachments/assets/9bbcea0d-169d-435b-902c-d34b067d41e6" />
 
-##
+<img width="1127" height="710" alt="Screenshot 2026-12-21 213850" src="https://github.com/user-attachments/assets/db2bfc5e-3cb2-46af-b8b8-8803abbb9c73" />
+
+## Mengedit Stok Ikan
+<img width="1130" height="711" alt="Screenshot 2026-12-21 213945" src="https://github.com/user-attachments/assets/0a11cb12-cd8a-4a0e-acaa-26a1d996ad49" />
+
+<img width="1127" height="711" alt="Screenshot 2026-12-21 214025" src="https://github.com/user-attachments/assets/bd2188d4-b0dc-467d-9c0c-ae47cbc136ec" />
+
+## Menghapus Data Ikan
+<img width="1128" height="711" alt="Screenshot 2026-12-21 214113" src="https://github.com/user-attachments/assets/848c3c76-8dd9-4126-9582-056c8e8f7658" />
+
+## Mencari Nama Ikan
+<img width="1131" height="715" alt="Screenshot 2026-12-21 214229" src="https://github.com/user-attachments/assets/fcb2de7e-5a35-40c1-b7b6-8259d1cd0f41" />
+
+
 ## Teknologi
 
 - Java (Swing, JDBC, Thread)
