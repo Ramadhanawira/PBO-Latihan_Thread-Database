@@ -194,6 +194,7 @@ java -cp "bin:lib/*" ui.IkanFrame
 ## Setelah di Tambah Ikan
 <img width="1130" height="712" alt="Proses Menambah Ikan Berhasil" src="https://github.com/user-attachments/assets/9bbcea0d-169d-435b-902c-d34b067d41e6" />
 
+
 <img width="1127" height="710" alt="Screenshot 2026-12-21 213850" src="https://github.com/user-attachments/assets/db2bfc5e-3cb2-46af-b8b8-8803abbb9c73" />
 
 ## Mengedit Stok Ikan
