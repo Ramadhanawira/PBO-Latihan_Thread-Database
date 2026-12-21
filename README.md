@@ -200,10 +200,14 @@ java -cp "bin:lib/*" ui.IkanFrame
 ## Mengedit Stok Ikan
 <img width="1130" height="711" alt="Screenshot 2026-12-21 213945" src="https://github.com/user-attachments/assets/0a11cb12-cd8a-4a0e-acaa-26a1d996ad49" />
 
+
 <img width="1127" height="711" alt="Screenshot 2026-12-21 214025" src="https://github.com/user-attachments/assets/bd2188d4-b0dc-467d-9c0c-ae47cbc136ec" />
 
 ## Menghapus Data Ikan
 <img width="1128" height="711" alt="Screenshot 2026-12-21 214113" src="https://github.com/user-attachments/assets/848c3c76-8dd9-4126-9582-056c8e8f7658" />
+
+
+<img width="1128" height="712" alt="Tampilan Sebelum di Tambah Ikan Baru" src="https://github.com/user-attachments/assets/ac788eff-203a-48d1-be56-d4949002a88d" />
 
 ## Mencari Nama Ikan
 <img width="1131" height="715" alt="Screenshot 2026-12-21 214229" src="https://github.com/user-attachments/assets/fcb2de7e-5a35-40c1-b7b6-8259d1cd0f41" />
