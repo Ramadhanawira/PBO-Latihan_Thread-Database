@@ -42,14 +42,22 @@ TokoIkanHiasJDBC/
 
 ### Alur Kerja Aplikasi
 
-```mermaid
-flowchart LR
-    UI["IkanFrame (UI / EDT)"] -->|latar(): Thread baru| DAO["IkanDAO (DAO)"]
-    DAO -->|Ambil koneksi| K["Koneksi"]
-    K -->|JDBC| MySQL[("MySQL: db_ikan_hias.ikan")]
-    DAO -->|Hasil query / status| Invoke["SwingUtilities.invokeLater()"]
-    Invoke -->|Perbarui tabel, ringkasan & status| UI
-```
+TokoIkanHiasJDBC/
+├── .vscode/
+│   └── settings.json              # Konfigurasi source path, output path, dan library JAR
+├── lib/                           # Library eksternal (MySQL Connector/J)
+├── bin/                           # Hasil kompilasi file .class
+├── sql/
+│   └── db_ikan_hias.sql           # Skrip SQL untuk latihan manual
+└── src/
+    ├── config/
+    │   └── Koneksi.java           # Koneksi JDBC MySQL & inisialisasi tabel ikan
+    ├── model/
+    │   └── Ikan.java              # Kelas model/entitas data ikan
+    ├── dao/
+    │   └── IkanDAO.java           # DAO: INSERT, SELECT, UPDATE, DELETE, ringkasan
+    └── ui/
+        └── IkanFrame.java         # Antarmuka Swing (JFrame), validasi, dan entry point (main)
 
 ---
 
