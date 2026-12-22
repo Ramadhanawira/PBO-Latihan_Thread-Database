@@ -186,7 +186,7 @@ java -cp "bin:lib/*" ui.IkanFrame
 ---
 
 
-## Hasil Percobaan
+## Hasil Percobaan :
 
 ## Sebelum di Tambah Ikan
 <img width="1128" height="712" alt="Tampilan Sebelum di Tambah Ikan Baru" src="https://github.com/user-attachments/assets/fa310eca-ab20-4119-b13f-4152e9fba21c" />
