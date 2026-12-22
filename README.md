@@ -188,10 +188,10 @@ java -cp "bin:lib/*" ui.IkanFrame
 
 ## Hasil Percobaan :
 
-## Sebelum di Tambah Ikan
+## Sebelum di Tambah Stok Ikan Baru
 <img width="1128" height="712" alt="Tampilan Sebelum di Tambah Ikan Baru" src="https://github.com/user-attachments/assets/fa310eca-ab20-4119-b13f-4152e9fba21c" />
 
-## Setelah di Tambah Ikan
+## Setelah di Tambah Stok Ikan Baru
 <img width="1130" height="712" alt="Proses Menambah Ikan Berhasil" src="https://github.com/user-attachments/assets/9bbcea0d-169d-435b-902c-d34b067d41e6" />
 
 
